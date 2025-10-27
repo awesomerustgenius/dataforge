@@ -13,7 +13,7 @@
     </product>
 
     <sale>
-        <id>2020-3987</id>
+        <id>20203987</id>
         <product-id>862</product-id>
         <date>1238563890</date>
         <quantity>0.753</quantity>
@@ -21,7 +21,7 @@
     </sale>
 
     <sale>
-        <id>2020-3992</id>
+        <id>20203992</id>
         <product-id>236</product-id>
         <date>1238567890</date>
         <quantity>1</quantity>
